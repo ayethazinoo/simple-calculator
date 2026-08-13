@@ -1,0 +1,24 @@
+.btn-container{
+    width: 400px;
+}
+.btn-group{
+    display: flex;
+    transition: 0.5s;
+}
+.btn{
+    width: 100px;
+    height: 40px;
+    border: none;
+}
+.btn-cal{
+    width: 100px;
+    height: 40px;
+    border: none;
+    background-color: orange;
+}
+.btn:hover{
+    background-color: bisque;
+}
+.btn-cal:hover{
+    background-color: bisque;
+}

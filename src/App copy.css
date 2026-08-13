@@ -1,0 +1,32 @@
+.form-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.user-name , .user-email , .user-message, .user-option{
+    width: 300px;
+    margin: 5px 0px;
+
+}
+.btn-create{
+    background-color: black;
+    color: white;
+    border-radius: 3px;
+    width: 70px;
+    height: 30px;
+    border: none;
+    margin: 5px 10px;
+}
+.btn-red{
+    width: auto;
+    background-color: red;
+}
+.btn-blue{
+    width: auto;
+    background-color: blue;
+}
+.user-checkbox{
+    margin: 10px 0px;
+}
+

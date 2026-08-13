@@ -1,0 +1,11 @@
+.red{
+    color: red;
+}
+.bg-dark{
+    background-color: black;
+    color: white;
+}
+.bg-white{
+    background-color: beige;
+    color: black;
+}

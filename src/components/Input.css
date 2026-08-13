@@ -1,0 +1,10 @@
+.inputText{
+    width: 400px;
+    height: 40px;
+    background-color: #454545;
+    color: white;
+    text-align: end;
+    line-height: 40px;
+    font-size: 20px;
+    padding-right: 10px;
+}
